@@ -2,11 +2,11 @@ import os
 import requests
 
 from dotenv import load_dotenv
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 load_dotenv()
 
-mcp = FastMCP("wether-server")
+mcp = MCPServer("wether-server")
 
 WETHER_API_KEY = os.getenv("WETHER_API_KEY")
 

@@ -1,15 +1,15 @@
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 
-mcp = FastMCP("math-server")
+mcp = MCPServer("math-server")
 
 @mcp.tool()
-def addition(*num:int)->int:
+def addition(a:int,b:int)->int:
     """
     Add multiple numbers and return the total.
     """
-    total = sum(num)
-    return total
+    return a+b
+
 
 @mcp.tool()
 def substract(a:int, b:int)->int:
